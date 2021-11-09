@@ -397,3 +397,33 @@ Description:|Returns the coordinates (X, Y) of the top left corner of the system
 In:|-
 Out:|the coordinate of the top left point
 Example(s):|`\| Check \| Window Top Left \| 100, 150 \| `
+
+## Query Fixture: Extract Grid
+
+The Extract Grid fixture implements a query allowing you to extract the values of a grid control. The parameter is a search criterion in the same format as the script fixture: `method:locator`. The first row of the table specifies the headers you are interested in. 
+Before using this fixture, start the application using the script fixture. 
+The screenshot below shows the system under test.
+
+Here are an example system under test and the corresponding test page:
+
+![Sample Grid](images/SampleGrid.png)
+
+```
+!|Query: Extract Grid|id:DataGrid1                                            |
+|Id                  |Title                                          |Status  |
+|100                 |Create UI Automation fixture                   |Done    |
+|101                 |Create demo UI Automation application          |Active  |
+|102                 |Add UI Automation fixture to application       |Approved|
+|103                 |Test UI Automation fixture with GridData object|New     |
+|104                 |http://localhost:8080                          |Resolved|
+
+!|Subset Query: Extract Grid|id:DataGrid1                                |
+|Id                         |Title                                |Status|
+|100                        |Create UI Automation fixture         |Done  |
+|101                        |Create demo UI Automation application|Active|
+```
+
+The result:
+
+![Sample Grid Test Result](images/SampleGridTestResult.png)
+
