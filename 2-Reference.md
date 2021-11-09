@@ -197,7 +197,7 @@ Example(s):|\| Normal Window \|
 
 ||Press Key
 --|:--
-Description:|Use the SendKeys.SendWait method to simulate keypresses. For more details on formats see http://msdn.microsoft.com/en-us/library/vstudio/system.windows.forms.sendkeys(v=vs.100).aspx 
+Description:|Use the `SendKeys.SendWait` method to simulate keypresses. For more details on formats see http://msdn.microsoft.com/en-us/library/vstudio/system.windows.forms.sendkeys(v=vs.100).aspx 
 
 ||In:  key to press
 --|:--
@@ -207,8 +207,8 @@ Example(s):|\| Press Key \| ^{F4} \|
 ||Property Of Control
 --|:--
 Description:|Return a property of a control
-In: property name, 
-search criterion	Out: the property value
+In:|property name, search criterion
+Out:|the property value
 Example(s):|\|$className=\|Property\|ClassName\|of control\|myControl\|
 
 ||Resize Window To
@@ -285,7 +285,7 @@ Example(s):|\| show \| snapshot of control \| Result \|
 Description:|Start an executable application, optionally with a working folder and/or arguments
 In:|path to the executable including the application name [, command line arguments] [, path to the working folder]
 Out:|success? (true/false)
-Example(s):|\| Start Application \| C:\Windows\System32\Calc.exe \|<br/>\| Start Application \| notepad.exe \| with arguments \| test.txt \|<br/>\| Start Application \| notepad.exe \| with working folder \| c:\temp \|
+Example(s):|\| Start Application \| C:\Windows\System32\Calc.exe \|<br/>\| Start Application \| notepad.exe \| with arguments \| test.txt \|<br/>\| Start Application \| notepad.exe \| with working folder \| c:\\temp \|
 Note:|Set/No Automatic Switch To Application defines whether a switch to the application will be attempted.
 
 ||Switch To Parent Window
