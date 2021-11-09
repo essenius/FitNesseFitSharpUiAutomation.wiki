@@ -51,7 +51,7 @@ Example(s):|`\| $id= \| Application Process Id \| `
 Description:|Get the location specification of the first cell in a grid that contains a value
 In:|grid control search criterion, value to search for in the grid	
 Out:|cell specification (`row:x`, `column:y`) or null if the control is not a grid or the value is not found
-Example(s):|`\| $spec= | Cell In Control \| myGrid \| containing \| hello \|`
+Example(s):|`\| $spec= \| Cell In Control \| myGrid \| containing \| hello \|`
 
 ||Click Control
 --|:--
@@ -79,23 +79,21 @@ Example(s):|`\| Collapse Control \| Id:TreeView1 \|`
 Description:|Returns the number of columns in a grid control  
 In:|search criterion
 Out:|the number of columns in the control (int)
-Example(s):|`\| Check \| Column Count Of Control \| Name:myGrid | 4 \|`
+Example(s):|`\| Check \| Column Count Of Control \| Name:myGrid \| 4 \|`
 
 ||Control Exists
 --|:--
 Description:|Returns whether a certain control exists. 
 In:|search criterion
 Out:|whether the control is present (true/ false)
-Example(s):|`\| Control \| Sine \| Exists \|`
-| Control \| ControlType:Slider \| Exists |
+Example(s):|`\| Control \| Sine \| Exists \|`<br/>`\| Control \| ControlType:Slider \| Exists \|`
 
 ||Control Is Visible
 --|:--
 Description:|Returns whether a certain control is visible. 
 In:|search criterion
 Out:|whether the control is visible (true/ false)
-Example(s):|`\| Control \| Warning \| Is Visible \|`
-| Control \| Name:Subtract \| Is Visible |
+Example(s):|`\| Control \| Warning \| Is Visible \|`<br/>`\| Control \| Name:Subtract \| Is Visible \|`
 
 ||Double Click Control
 --|:--
@@ -198,11 +196,9 @@ Example(s):|`\| Normal Window \| `
 ||Press Key
 --|:--
 Description:|Use the `SendKeys.SendWait` method to simulate keypresses. For more details on formats see http://msdn.microsoft.com/en-us/library/vstudio/system.windows.forms.sendkeys(v=vs.100).aspx 
-
-||In:  key to press
---|:--
-Description:|Out:  whether or not the keys could be pressed
-Example(s):|`\| Press Key \| ^{F4} \| `
+In:|key to press
+Out:| whether or not the keys could be pressed
+Example(s):|`\| Press Key \| ^{F4} \|`
 
 ||Property Of Control
 --|:--
@@ -287,7 +283,7 @@ Description:|Start an executable application, optionally with a working folder a
 In:|path to the executable including the application name [, command line arguments] [, path to the working folder]
 Out:|success? (true/false)
 Example(s):|`\| Start Application \| C:\Windows\System32\Calc.exe \|`<br/>`\| Start Application \| notepad.exe \| with arguments \| test.txt \|`<br/>`\| Start Application \| notepad.exe \| with working folder \| c:\\temp \|`
-Note:|Set/No Automatic Switch To Application defines whether a switch to the application will be attempted.
+Note:|`Set/No Automatic Switch To Application` defines whether a switch to the application will be attempted.
 
 ||Switch To Parent Window
 --|:--
@@ -315,7 +311,7 @@ Example(s):|`\| set timeout \| 20 \| seconds \| `
 Description:|Toggles the value of a control.  
 In:|search criterion
 Out:|whether or not the control could be toggled (true/false)
-Example(s):|`\| Toggle Control \| CheckBox1 \|<br/>| Toggle Control | Id:354 |`
+Example(s):|`\| Toggle Control \| CheckBox1 \|`<br/>`\| Toggle Control \| Id:354 \|`
 
 ||UWP Apps Are Supported
 --|:--
@@ -329,7 +325,7 @@ Example(s):|`\| ensure \| UWP apps are supported \| `
 Description:|Returns the value of a control. Tries to return an appropriate value based on the control type.  
 In:|search criterion
 Out:|the value (string)
-Example(s):|`\| Check | Value Of Control \| Id:textAnswer \| 30 \|`<br/>`\| Check \| Value Of Control \| Result \| ~=0.45990349 |`
+Example(s):|`\| Check \| Value Of Control \| Id:textAnswer \| 30 \|`<br/>`\| Check \| Value Of Control \| Result \| ~=0.45990349 \|`
 
 ||Wait For Control
 --|:--
@@ -343,7 +339,7 @@ Example(s):|`\| Wait For Control \| Radians \|`<br/>`\| Wait For Control \| Id:3
 Description:|Waits for a control to appear, and then clicks it.
 In:|search criterion
 Out:|success? (true/false)
-Example(s):|`\| Wait For Control \| Radians \| and click\|`
+Example(s):|`\| Wait For Control \| Radians \| and click \|`
 
 ||Wait For Process
 --|:--
@@ -378,7 +374,7 @@ Example(s):|`\| Wait For Control \| Radians \|`<br/>`\| Wait For Control \| Id:3
 Description:|Returns the window size of the system under test as a pair  of width, height in pixels
 In:|-
 Out:|the size in pixels
-Example(s):|`\| Check \| Window Size |400, 240\|`
+Example(s):|`\| Check \| Window Size \| 400, 240 \|`
 
 ||Window Snapshot [Minus Outer Pixels]
 --|:--
@@ -400,4 +396,4 @@ Example(s):|`\| $snapshot= \| Window Snapshot Object \|`<br/>`\| $snapshot= \| W
 Description:|Returns the coordinates (X, Y) of the top left corner of the system under test’s window
 In:|-
 Out:|the coordinate of the top left point
-Example(s):|`\| Check \| Window Top Left \|100, 150\| `
+Example(s):|`\| Check \| Window Top Left \| 100, 150 \| `
