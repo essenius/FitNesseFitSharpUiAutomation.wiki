@@ -21,7 +21,7 @@ You can also use more than one locator in a search; they will then be both appli
 
 Examples:
 
-|
+|||
 --|--
 `| Select Item   | id:MainTab |`|Selects an item with the Automation ID MainTab
 `| Click Control | Cancel     |`| Click the control named Cancel (default=Name).
