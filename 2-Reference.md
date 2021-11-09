@@ -282,10 +282,10 @@ Out:|the value (string)
 Example(s):|\| show \| snapshot of control \| Result \| 
 
 ||Start Application [With Arguments] [With Working Folder] [With Arguments And Working Folder]
+--|:--
 Description:|Start an executable application, optionally with a working folder and/or arguments
 In:|path to the executable including the application name [, command line arguments] [, path to the working folder]
 Out:|success? (true/false)
-
 Example(s):|\| Start Application \| C:\Windows\System32\Calc.exe \|<br/>\| Start Application \| notepad.exe \| with arguments \| test.txt \|<br/>\| Start Application \| notepad.exe \| with working folder \| c:\\temp \|
 Note:|Set/No Automatic Switch To Application defines whether a switch to the application will be attempted.
 
