@@ -23,9 +23,9 @@ Examples:
 
 |||
 --|--
-`| Select Item   | id:MainTab |`|Selects an item with the Automation ID MainTab
-`| Click Control | Cancel     |`| Click the control named Cancel (default=Name).
-`| Search By     | Id         |`|Set default search method to Id
-`| Select Item   | MainTab    |`|Select the item with the automation ID MainTab 
-`| Check       | Control Exists | Name:Note: |`|Looks for a control named Note:
-`|Click Control|ControlType:Button && Name:OK|`|Look for a Button control named OK.
+`\| Select Item   \| id:MainTab \|`|Selects an item with the Automation ID MainTab
+`\| Click Control \| Cancel     \|`| Click the control named Cancel (default=Name).
+`\| Search By     \| Id         \|`|Set default search method to Id
+`\| Select Item   \| MainTab    \|`|Select the item with the automation ID MainTab 
+`\| Check       \| Control Exists \| Name:Note: \|`|Looks for a control named Note:
+`\|Click Control\|ControlType:Button && Name:OK\|`|Look for a Button control named OK.
