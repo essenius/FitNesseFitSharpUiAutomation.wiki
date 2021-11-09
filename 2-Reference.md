@@ -20,8 +20,9 @@ A default is taken if no method is specified. Unless `Search By` is used, the de
 You can also use more than one locator in a search; they will then be both applied (logical ‘and’). To separate locators use a double ampersand surrounded by two spaces (`&&`). 
 
 Examples:
-|||
---+--
+
+|
+--|--
 `| Select Item   | id:MainTab |`|Selects an item with the Automation ID MainTab
 `| Click Control | Cancel     |`| Click the control named Cancel (default=Name).
 `| Search By     | Id         |`|Set default search method to Id
