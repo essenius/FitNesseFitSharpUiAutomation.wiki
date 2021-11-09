@@ -18,6 +18,6 @@ These building blocks are quite generic, and only need to be developed once. Tho
 
 We assume that you have setup FitNesse, FitSharp and the fixtures as per the [readme](..).
 
-|test
+||test
 --|--
 one|two
