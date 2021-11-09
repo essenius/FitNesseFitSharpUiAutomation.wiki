@@ -7,12 +7,12 @@ We start with a generic warning – test automation should not be primarily focu
 Windows comes with a user interface automation framework called the .Net Automation Framework. This allows automation of applications with UIs based on Windows Forms or Windows Presentation Foundation (WPF). This framework is part of .Net, and is therefore readily available. We can combine the use of the .Net Automation Framework with FitNesse. This puts the testers in the driver’s seat to define and maintain test cases, while only requiring a minimal level of development work, which we can standardize.
 
 Technical steps contain building blocks like:
-•	Open application
-•	Press a button
-•	Click a control
-•	Enter a text in a text box
-•	Retrieve the value of a text box
-•	Wait for a control
+* Open application
+* Press a button
+* Click a control
+* Enter a text in a text box
+* Retrieve the value of a text box
+* Wait for a control
 
 These building blocks are quite generic, and only need to be developed once. Those are good candidates to be implemented as FitNesse fixtures, isolating the .Net Automation Framework from the testers. These building blocks are what the UiAutomation fixture provides.
 
