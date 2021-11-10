@@ -62,7 +62,7 @@ Example(s):|`\| Click Control \| Add \|`<br/>`\| Click Control \| Id:143 \|`
 
 ||Close Application
 --|:--
-Description:|Close a running application. It does so by closing the main window. It does not force a close if warnings or notifications pop up (e.g. “are you sure?”)
+Description:|Close a running application. It does so by closing the main window.<br/>It does not force a close if warnings or notifications pop up (e.g. “are you sure?”)
 In:|-
 Out:|whether or not the application could be closed (true/false)
 Example(s):|`\| Close Application \|`
@@ -139,7 +139,7 @@ Example(s):|`\| Expand Control \| Id:TreeView1 \|`
 
 ||Forced Close Application
 --|:--
-Description:|Close a running application by closing the main window. If the close does not succeed, it will try and kill the process (i.e. forced close).
+Description:|Close a running application by closing the main window.<br/>If the close does not succeed, it will try and kill the process (i.e. forced close).
 In:|-
 Out:|true
 Example(s):|`\| Forced Close Application \|`
@@ -149,7 +149,7 @@ Example(s):|`\| Forced Close Application \|`
 Description:|Returns whether the current application is an UWP app
 In:|-
 Out:|UWP App? (true/ false)
-Example(s):|`\| ensure \| Is UWP App\| `
+Example(s):|`\| ensure \| Is UWP App \| `
 
 ||Maximize Window
 --|:--
@@ -181,7 +181,7 @@ Example(s):|`\| $name= \| name of control \|`
 
 ||No Automatic Switch To Application
 --|:--
-Description:|If an application gets started, no automatic switch to the application window will be attempted. This will then need to be done manually with a `Switch To Window` command.
+Description:|If an application gets started, no automatic switch to the application window will be attempted.<br/>This will then need to be done manually with a `Switch To Window` command.
 In:|-
 Out:|-
 Example(s):|`\| No Automatic Switch To Application \|`
@@ -230,7 +230,7 @@ Example(s):|`\| Search By \| Name \|`
 
 ||Selected Cell In Control
 --|:--
-Description:|Get the row and column of the selected cell in a control. If multiple cells are selected, it returns the first only
+Description:|Get the row and column of the selected cell in a control.<br/>If multiple cells are selected, it returns the first only
 In:|grid control search criterion
 Out:|coordinates of the selected cell
 Example(s):|`\| $cell= \| Selected Cell In Control \|`
@@ -282,7 +282,7 @@ Example(s):|`\| show \| snapshot of control \| Result \| `
 Description:|Start an executable application, optionally with a working folder and/or arguments
 In:|path to the executable including the application name [, command line arguments] [, path to the working folder]
 Out:|success? (true/false)
-Example(s):|`\| Start Application \| C:\Windows\System32\Calc.exe \|`<br/>`\| Start Application \| notepad.exe \| with arguments \| test.txt \|`<br/>`\| Start Application \| notepad.exe \| with working folder \| c:\\temp \|`
+Example(s):|`\| Start Application \| C:\Windows\System32\Calc.exe \|`<br/>`\| Start Application \| notepad.exe \| with arguments \| test.txt \|`<br/>`\| Start Application \| notepad.exe \| with working folder \| c:\temp \|`
 Note:|`Set/No Automatic Switch To Application` defines whether a switch to the application will be attempted.
 
 ||Switch To Parent Window
@@ -301,7 +301,7 @@ Example(s):|`\| Ensure \| Switch to Parent Window \| `
 
 ||Timeout Seconds (property)
 --|:--
-Description:|Set/get the default timeout for all wait commands. Default value is 3 seconds. Max is 3600 * 24 * 24 (i.e. 24 days)
+Description:|Set/get the default timeout for all wait commands. Default value is 3 seconds.<br/>Max is 3600 * 24 * 24 (i.e. 24 days)
 In:|timeout value in seconds (set)
 Out:|timeout value in seconds (get)
 Example(s):|`\| set timeout \| 20 \| seconds \| `
@@ -378,7 +378,7 @@ Example(s):|`\| Check \| Window Size \| 400, 240 \|`
 
 ||Window Snapshot [Minus Outer Pixels]
 --|:--
-Description:|Take a snapshot of the current window and return it as an HTML image in base 64 format. Optionally the snapshot can remove an inner border.
+Description:|Take a snapshot of the current window and return it as an HTML image in base 64 format.<br/>Optionally the snapshot can remove an inner border.
 In:|[the border width that needs to be removed from the snapshot]
 Out:|the snapshot in HTML img
 Example(s):|`\| Show \| Window Snapshot \|`<br/>`\| Show \| Window Snapshot Minus Outer \| 5 \| Pixels \| `
@@ -389,7 +389,7 @@ Note:|Border removal is useful to remove semi-transparent borders to enable pict
 Description:|Take a snapshot of the current window and return it as a Snapshot object
 In:|[the border width that needs to be removed from the snapshot]
 Out:|the snapshot object
-Example(s):|`\| $snapshot= \| Window Snapshot Object \|`<br/>`\| $snapshot= \| Window Snapshot Object Minus Outer\| 10 \| Pixels \| `
+Example(s):|`\| $snapshot= \| Window Snapshot Object \|`<br/>`\| $snapshot= \| Window Snapshot Object Minus Outer \| 10 \| Pixels \| `
 
 ||Window Top Left
 --|:--
