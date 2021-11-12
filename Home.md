@@ -1,8 +1,6 @@
 Welcome to the FitNesseFitSharpUiAutomation wiki!
 
-# Testing Thick Client Windows Applications via the User Interface
-
-## Introduction
+## Testing Thick Client Windows Applications via the User Interface
 
 We start with a generic warning – test automation should not be primarily focused at the UI level. You should use test automation at the UI level to test the UI, and potentially to do some overall tests. But most of the functionality should be tested via API-based testing.
 
