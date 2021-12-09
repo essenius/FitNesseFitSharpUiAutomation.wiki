@@ -401,7 +401,9 @@ Example(s):|`\| Check \| Window Top Left \| 100, 150 \| `
 ## Query Fixture: Extract Grid
 
 The Extract Grid fixture implements a query allowing you to extract the values of a grid control. The parameter is a search criterion in the same format as the script fixture: `method:locator`. The first row of the table specifies the headers you are interested in. 
+
 Before using this fixture, start the application using the script fixture. 
+
 The screenshot below shows the system under test.
 
 Here are an example system under test and the corresponding test page:
