@@ -404,8 +404,6 @@ The Extract Grid fixture implements a query allowing you to extract the values o
 
 Before using this fixture, start the application using the script fixture. 
 
-The screenshot below shows the system under test.
-
 Here are an example system under test and the corresponding test page:
 
 ![Sample Grid](images/SampleGrid.png)
