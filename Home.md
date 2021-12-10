@@ -19,3 +19,5 @@ These building blocks are quite generic, and only need to be developed once. Tho
 We assume that you have setup FitNesse, FitSharp and the fixtures as per the [readme](..).
 
 Have a look at [the first test](1-Creating-A-First-Test).
+
+[Acceptance Testing Wiki](https://github.com/essenius/AcceptanceTesting/wiki)
