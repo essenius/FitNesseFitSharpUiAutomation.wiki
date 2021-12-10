@@ -20,4 +20,4 @@ We assume that you have setup FitNesse, FitSharp and the fixtures as per the [re
 
 Have a look at [the first test](1-Creating-A-First-Test).
 
-[Acceptance Testing Wiki](https://github.com/essenius/AcceptanceTesting/wiki)
+[Acceptance Testing Wiki](../../AcceptanceTesting/wiki)
