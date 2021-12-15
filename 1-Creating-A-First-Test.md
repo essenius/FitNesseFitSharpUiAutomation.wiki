@@ -39,11 +39,11 @@ Elements don't always have a name; but sometimes they have AutomationIds instead
 ![Degrees Details](images/CalcDegreesDetails.png)
 
 Click it and watch it chage into a RAD button. Notice how this button has automation ID `radButton`.
-Next, we have a look at the digit buttons. They have names 'Zero' to 'Nine'. We also have the negate (+/-) button, which has the automation ID `negateButton`. Next, we want to click the Trigonomy button which as automation ID 'trigButton. Clicking that opens the trigonometry functions, of which we want to use `sin` which has the name `Sine`. We also want to know how we can check the result, so we hover over the result element to find out that its automation ID is `CalculatorResults`. Note how the Name is currently less useful for automation, since it displays the result of the last calculation, initially `Display is 0`.
+Next, we have a look at the digit buttons. They have names `Zero` to `Nine`. We also have the negate (`+/-`) button, which has the automation ID `negateButton`. Next, we want to click the Trigonomy button which as automation ID `trigButton`. Clicking that opens the trigonometry functions, of which we want to use `sin` which has the name `Sine`. We also want to know how we can check the result, so we hover over the result element to find out that its automation ID is `CalculatorResults`. Note how the Name is less useful for automation, since it displays the result of the last calculation, initially `Display is 0`.
 
-Now go back to the menu (the three lines) and inspect the Standard option by hovering over it. It has an access key entry called `Alt 1`, implying that you can also select the Standard option by pressing Alt-1.
+Now go back to the menu (the three lines) and inspect the Standard option by hovering over it. It has an access key entry called `Alt 1`, implying that you can also select the Standard option by pressing the Alt and 1 keys simultaneously.
 
-THere is one peculiarity we need to clarify. Calculator is a UWP application which starts another application under the hood. So we will need to cater for that. We do this by not automatically switching to the application that we start, then waiting for the calculator process to appear, and then switching to that new process. 
+There is one peculiarity we need to clarify. Calculator is a UWP application which starts another application under the hood. So we will need to cater for that. We do this by not automatically switching to the application that we start, then waiting for the calculator process to appear, and then switching to that new process. 
 
 Knowing all this, we can create a simple Calculator workflow:
 
