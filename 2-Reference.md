@@ -11,7 +11,7 @@ Search Method|Explanation
 `Id`|Automation ID property of the control
 `IsEnabled`|Whether the control is enabled
 `IsPassword`|Whether the control contains protected content
-`Name<br/>Caption`|Name property of the control (which is usually the caption as well)
+`Name`<br/>`Caption`|Name property of the control (which is usually the caption as well)
 `ProcessId`|process ID (only relevant for windows)
 `WindowHandle`|Native window handle
 
