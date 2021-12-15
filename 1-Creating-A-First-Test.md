@@ -14,7 +14,9 @@ We start by showing how to use the standard Notepad application. Go to http://lo
 ```
 
 When you run this, it should start Notepad, and then enter the above text. 
+
 ![Notepad Running](images/NotepadRunning.png)
+
 ![Notepad Ended](images/NotepadEnded.png)
 
 Let’s go through the test line by line. The line `!| Script | Ui Automation Fixture |` lets FitNesse know we are going to create a test case script using the `UiAutomationFixture` class. The following lines in the table are all method calls to the fixture class.
