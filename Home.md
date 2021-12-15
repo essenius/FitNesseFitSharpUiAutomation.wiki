@@ -6,6 +6,8 @@ We start with a generic warning – test automation should not be primarily focu
 
 Windows comes with a user interface automation framework called the .Net Automation Framework. This allows automation of applications with UIs based on Windows Forms or Windows Presentation Foundation (WPF). This framework is part of .Net, and is therefore readily available. We can combine the use of the .Net Automation Framework with FitNesse. This puts the testers in the driver’s seat to define and maintain test cases, while only requiring a minimal level of development work, which we can standardize.
 
+The [Wiki of the Selenium fixture](../../FitNesseFitSharpSelenium/wiki) shows a table with the different levels of asbstraction that make sense to distinguish in creating maintainable tests. That is as applicable to thick client application testing as it is to web testing.
+
 Technical steps contain building blocks like:
 * Open application
 * Press a button
