@@ -79,3 +79,5 @@ Knowing all this, we can create a simple Calculator workflow:
 ![Calc Run Result](images/CalcRunResult.png)
 
 Note how the tests sets the default search mechanism to `name` so you don't have to specify `Name:` if you search by name, but you do need to specify `id:` if you search by automation ID.
+
+This page showed a couple of quite simple examples. If you want to learn more about the capabilities, have a look at the demo pages by installing FitNesse with the UIAutomation fixture yourself as explained in the [readme](..) and checking out the demo suite. That also shows how to interact with list boxes and combo boxes, how to do drag & drop, window operations, how to take snapshots, and how to handle grids.
