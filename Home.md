@@ -8,7 +8,7 @@ Windows comes with a user interface automation framework called the .Net Automat
 
 The [Wiki of the Selenium fixture](../../FitNesseFitSharpSelenium/wiki) shows a table with the different levels of asbstraction that make sense to distinguish in creating maintainable tests. That is as applicable to thick client application testing as it is to web testing.
 
-Technical steps contain building blocks like:
+Technical steps contain atomic operations like:
 * Open application
 * Press a button
 * Click a control
@@ -16,10 +16,10 @@ Technical steps contain building blocks like:
 * Retrieve the value of a text box
 * Wait for a control
 
-These building blocks are quite generic, and only need to be developed once. Those are good candidates to be implemented as FitNesse fixtures, isolating the .Net Automation Framework from the testers. These building blocks are what the UiAutomation fixture provides.
+These operations are quite generic, and only need to be developed once. Those are good candidates to be implemented as FitNesse fixtures, isolating the .Net Automation Framework from the testers. That is what the UiAutomation fixture provides.
 
 We assume that you have setup FitNesse, FitSharp and the fixtures as per the [readme](..).
 
-Have a look at [the first test](1-Creating-A-First-Test).
+With that sorted, have a look at [the first test](1-Creating-A-First-Test)!
 
 [Acceptance Testing Wiki](../../AcceptanceTesting/wiki)
