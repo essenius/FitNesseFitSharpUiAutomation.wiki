@@ -16,7 +16,7 @@ Technical steps contain atomic operations like:
 * Retrieve the value of a text box
 * Wait for a control
 
-These operations are quite generic, and only need to be developed once. Those are good candidates to be implemented as FitNesse fixtures, isolating the .Net Automation Framework from the testers. That is what the UiAutomation fixture provides.
+These operations are quite generic, and only need to be developed once. Those are good candidates to be implemented as FitNesse fixtures, isolating the .Net Automation Framework from the test workflows. That is what the UiAutomation fixture provides.
 
 We assume that you have setup FitNesse, FitSharp and the fixtures as per the [readme](..).
 
